@@ -1,0 +1,37 @@
+#imgacceuil video{
+    width: 100%; /* La vidéo occupe 100% de la largeur de son conteneur parent */
+    height: 550px; /* La hauteur s'ajuste automatiquement pour conserver le ratio de la vidéo */
+}
+#imgacceuil{
+    width: 90%;
+    margin-left: 15px;
+}
+#rubrique{
+    margin-top: 30px;
+    width: 10%;
+}
+.Rubrique{
+    background-color: #2c3e50; /* Texte bleu marine */
+    height: 50px;
+    width: 100px;
+    display: block;
+    margin-top: 20px;
+}
+.Rubrique a{
+    color:#ecf0f1;
+    
+}
+body{
+    background-color: #ecf0f1; /* Fond gris clair */
+    font-family: 'Roboto';
+    line-height: 1.6;
+}
+.Rubrique.active {
+    background-color: black; /* Couleur de fond du bouton actif */
+    color:#ecf0f1 ; /* Couleur du texte du bouton actif */
+    border-radius: 5px;
+}
+#acceuil{
+    display: flex;
+    height: 40%;
+}

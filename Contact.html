@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaire de Contact</title>
+    <link rel="stylesheet" href="Contact.css" type="text/css">
+</head>
+<body>
+    <div id="page3">
+        <div id="rubrique">
+        <header>
+            <nav>
+                <button class="Rubrique"><a href="index.html"><img src="../doc Portfolio/logo accueil.jpeg" height="30px" width="50px"></a></button>
+                <button class="Rubrique"><a href="Apropos.html">About Me</a></button>
+                <button class="Rubrique"><a href="formationacade.html">Formations</a></button>
+                <button class="Rubrique"><a href="competence.html">Competences</a></button>
+                <button class="Rubrique"><a href="Experience.html">Experience</a></button>
+                <button class="Rubrique"><a href="activiteextra.html">activite Extrascolaire</a></button>
+                <button class="Rubrique active"><a href="Contact.html">Contacte Moi</a></button>
+                
+            </nav>
+        </header>
+        </div>
+    <div class="form-container">
+        <h2>Laissez-nous un message</h2>
+        <form id="contactForm" onsubmit="return validateForm()">
+            <label for="name">Nom:</label>
+            <input type="text" id="name" name="name" required placeholder="Entrez votre nom">
+            <label for="prenom">Prenom:</label>
+            <input type="text" id="prenom" name="prenom" required placeholder="Entrez votre Prenom">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required placeholder="Entrez votre email">
+            <label>Nationalite</label>
+            <select name="pays">
+                <option value="Senegal" selected> Senegal</option>
+                <option value="France"> France</option>
+                <option value="Mali"> Mali</option>
+                <option value="Italie"> Italie</option>
+                <option value="Mauritanie"> Mauritanie</option>
+                <option value="Canada"> Canada</option>
+                <option value="Autre"> Autre</option>
+            </select>
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" required placeholder="Entrez votre message"></textarea>
+
+            <button id="btntermine" type="submit">Terminer</button><br>
+            
+        </form>
+        <div id="errorMessage" class="error-message"></div>
+    </div>
+</div>
+<p class="contenvoie">Pour me contacter en privee cliquez sur le lien ci-dessous</p>
+<button id="btnenvoie"><a href="mailto:cdiop8066@gmail.com">Envoyer</a></button>
+    <script src="Contact.js"></script>
+</body>
+</html>
